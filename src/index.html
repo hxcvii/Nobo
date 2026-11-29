@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#24252B">
+<title>نوبت‌یار</title>
+<!--PWA-->
+<style>/*CSS*/</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><span>ن</span><div><strong>نوبت‌یار</strong><small id="clinic"></small></div></div>
+    <p class="label">فضای کاری</p><nav id="nav"></nav>
+    <p class="label">مدیریت</p><nav id="nav2"></nav>
+  </aside>
+  <main>
+    <header class="top"><div><small id="today-label"></small><h1 id="title"></h1><p id="subtitle"></p></div><div class="group"><select id="branch" aria-label="شعبه" hidden></select><button type="button" class="btn primary" id="add-top" data-action="new-appt"></button></div></header>
+    <div id="view"></div>
+  </main>
+</div>
+<nav class="tabs" id="tabs"></nav>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status"></div>
+<div id="lock" hidden></div>
+<div id="poster"></div>
+<script>/*JS*/</script>
+</body>
+</html>
